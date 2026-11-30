@@ -73,7 +73,7 @@ function handleOrderSubmit(e) {
         `Order: ${order}`,
     ].join('\n');
 
-    window.open(`https://wa.me/9779819120024?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
+    window.open(`https://wa.me/9779768022554?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
     closeOrderModal();
     showToast(`Thanks ${name}! Your pickup order is ready to send on WhatsApp.`, 'success');
 }

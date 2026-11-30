@@ -361,15 +361,16 @@ body {
 .mobile-nav-drawer {
     position: fixed;
     top: 0;
-    right: -320px;
+    right: -340px;
     width: 300px;
     height: 100vh;
+    height: 100dvh;
     background: var(--cream-warm);
-    z-index: 1100;
+    z-index: 1000;
     box-shadow: -10px 0 30px rgba(0, 0, 0, 0.15);
     display: flex;
     flex-direction: column;
-    padding: 24px;
+    overflow-y: auto;
     transition: var(--transition);
 }
 
@@ -379,8 +380,31 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding-bottom: 20px;
+    gap: 12px;
+    padding: 16px 20px;
     border-bottom: 1px solid var(--glass-border);
+    flex-shrink: 0;
+    min-width: 0;
+}
+
+/* Keep the drawer brand compact and on one line. */
+.mobile-drawer-header .logo-brand {
+    min-width: 0;
+    gap: 10px;
+    white-space: nowrap;
+}
+
+.mobile-drawer-header .logo-img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    flex-shrink: 0;
+    border-radius: 50%;
+}
+
+.mobile-drawer-header .logo-title {
+    font-size: 1rem;
+    line-height: 1.15;
 }
 
 .drawer-close-btn {
@@ -393,39 +417,40 @@ body {
 
 .mobile-nav-links {
     list-style: none;
-    margin-top: 24px;
+    margin-top: 16px;
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 8px;
+    padding: 0 20px;
+    flex-shrink: 0;
 }
 
 .mobile-nav-links a {
-    font-size: 1.1rem;
-    font-weight: 500;
+    font-size: 1rem;
+    font-weight: 600;
     color: var(--warm-chai-dark);
     text-decoration: none;
 }
 
 .mobile-drawer-actions {
-    margin-top: auto;
-    padding-top: 24px;
+    margin-top: 12px;
+    padding: 16px 20px 20px;
     border-top: 1px solid var(--glass-border);
+    flex-shrink: 0;
 }
 
 .mobile-contact-info {
-    margin-top: 16px;
-    font-size: 0.88rem;
+    margin-top: 10px;
+    font-size: 0.82rem;
     color: var(--text-secondary);
+    line-height: 1.6;
 }
 
 .mobile-nav-overlay {
     position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
+    inset: 0;                    /* covers full viewport including safe areas */
     background: rgba(0, 0, 0, 0.4);
-    z-index: 1050;
+    z-index: 999;
     opacity: 0;
     pointer-events: none;
     transition: var(--transition);
@@ -979,32 +1004,34 @@ body {
     .mobile-nav-drawer {
         width: min(85vw, 320px);
         right: -340px;
-        z-index: 3000;
-        padding: max(20px, env(safe-area-inset-top, 20px)) 20px 24px;
+        height: 100dvh;
+        overflow-y: auto;
+        z-index: 1000;
         border-top-left-radius: 20px;
         border-bottom-left-radius: 20px;
     }
 
     .mobile-nav-overlay {
-        z-index: 2999;
+        position: fixed;
+        inset: 0;
+        z-index: 999;
         backdrop-filter: blur(4px);
     }
 
     .mobile-nav-links {
-        gap: 10px;
-        margin-top: 20px;
+        gap: 6px;
+        margin-top: 12px;
     }
 
     .mobile-nav-links a {
-        padding: 12px 16px;
+        padding: 11px 16px;
         background: #F4FAF5;
         border: 1px solid #E1EBE2;
         border-radius: 12px;
         display: block;
-        font-size: 1rem;
+        font-size: 0.95rem;
         font-weight: 600;
         color: #122416;
-
     }
 
     .mobile-nav-links a:active {

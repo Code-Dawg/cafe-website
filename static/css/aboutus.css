@@ -63,6 +63,14 @@
     margin-bottom: 20px;
 }
 
+.about-hero-title .heading-ampersand {
+    display: inline-block;
+    font-family: var(--font-body, 'Plus Jakarta Sans', sans-serif);
+    font-size: 0.85em;
+    font-weight: 600;
+    vertical-align: 0.04em;
+}
+
 .about-hero-subtitle {
     font-size: 1.15rem;
     line-height: 1.65;
