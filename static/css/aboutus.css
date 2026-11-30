@@ -43,9 +43,10 @@
     backdrop-filter: blur(10px);
     border: 1px solid rgba(255, 255, 255, 0.25);
     color: #A3E635;
-    font-size: 0.82rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
+    font-family: var(--font-body, sans-serif);
+    font-size: 0.8rem;             /* ~12–13px eyebrow label */
+    font-weight: 600;
+    letter-spacing: 0.12em;
     padding: 6px 18px;
     border-radius: 50px;
     margin-bottom: 20px;
@@ -53,7 +54,7 @@
 }
 
 .about-hero-title {
-    font-family: var(--font-heading, 'Inter', sans-serif);
+    font-family: var(--font-heading, 'Fraunces', Georgia, serif);
     font-size: 3.2rem;
     font-weight: 700;
     line-height: 1.15;
@@ -90,7 +91,7 @@
 }
 
 .stat-num {
-    font-family: var(--font-heading, sans-serif);
+    font-family: var(--font-heading, 'Fraunces', Georgia, serif);
     font-size: 1.8rem;
     font-weight: 800;
     color: #A3E635;
@@ -122,9 +123,10 @@
 .section-tag {
     display: inline-block;
     color: #2E7D32;
-    font-size: 0.82rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
+    font-family: var(--font-body, sans-serif);
+    font-size: 0.8rem;             /* ~12–13px eyebrow label */
+    font-weight: 600;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
     margin-bottom: 8px;
 }
@@ -136,12 +138,13 @@
 }
 
 .section-title {
-    font-family: var(--font-heading, sans-serif);
+    font-family: var(--font-heading, 'Fraunces', Georgia, serif);
     font-size: 2.2rem;
     font-weight: 700;
     color: #122416;
     margin-bottom: 12px;
-    line-height: 1.25;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
 }
 
 .section-subtitle {
@@ -166,12 +169,13 @@
 }
 
 .story-content-col h2 {
-    font-family: var(--font-heading, sans-serif);
+    font-family: var(--font-heading, 'Fraunces', Georgia, serif);
     font-size: 2.2rem;
     font-weight: 700;
     color: #122416;
     margin: 8px 0 20px;
-    line-height: 1.25;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
 }
 
 .story-content-col p {
@@ -345,11 +349,13 @@
 }
 
 .outlet-name {
-    font-family: var(--font-heading, sans-serif);
+    font-family: var(--font-heading, 'Fraunces', Georgia, serif);
     font-size: 1.6rem;
     font-weight: 700;
     color: #122416;
     margin-bottom: 10px;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
 }
 
 .outlet-desc {
@@ -462,11 +468,12 @@
 }
 
 .promise-card h3 {
-    font-family: var(--font-heading, sans-serif);
+    font-family: var(--font-heading, 'Fraunces', Georgia, serif);
     font-size: 1.2rem;
     font-weight: 700;
     color: #122416;
     margin-bottom: 10px;
+    line-height: 1.2;
 }
 
 .promise-card p {
@@ -493,11 +500,13 @@
 }
 
 .callout-inner h2 {
-    font-family: var(--font-heading, sans-serif);
+    font-family: var(--font-heading, 'Fraunces', Georgia, serif);
     font-size: 2.3rem;
     font-weight: 700;
     color: #FFFFFF;
     margin-bottom: 12px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
 }
 
 .callout-inner p {

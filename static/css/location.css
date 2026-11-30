@@ -25,6 +25,8 @@
     font-weight: 600;
     margin: 10px 0 16px;
     color: #122416;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
 }
 
 .locations-hero-content p {
@@ -77,11 +79,12 @@
 }
 
 .branch-tag {
-    font-size: 0.78rem;
+    font-family: var(--font-body);
+    font-size: 0.8rem;             /* ~12–13px eyebrow label */
     font-weight: 600;
     color: var(--amber-gold);
     text-transform: uppercase;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.12em;
 }
 
 .live-status-badge {
@@ -102,6 +105,8 @@
     font-size: 2.1rem;
     font-weight: 600;
     color: var(--warm-chai-dark);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
 }
 
 .branch-name {
@@ -196,6 +201,8 @@
     font-weight: 600;
     color: var(--warm-chai-dark);
     margin: 8px 0 16px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
 }
 
 .contact-info-panel p {
@@ -252,6 +259,8 @@
     font-weight: 600;
     color: var(--warm-chai-dark);
     margin-bottom: 20px;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
 }
 
 .inquiry-form {
@@ -268,7 +277,7 @@
 
 @media (max-width: 768px) {
     .locations-hero { padding: 36px 16px 28px; }
-    .locations-hero-content h1 { font-size: 2.2rem; }
+    .locations-hero-content h1 { font-size: 2.2rem; letter-spacing: -0.015em; }
     .locations-container { padding: 0 16px; }
     .locations-grid { margin: 32px 0 48px; gap: 24px; }
     .location-info { padding: 20px 16px; }

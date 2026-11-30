@@ -50,7 +50,7 @@
     font-weight: 700;
     margin: 0 0 12px;
     letter-spacing: -0.02em;
-    line-height: 1.08;
+    line-height: 1.15;
     color: #FFFFFF;
     text-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
 }
@@ -103,11 +103,13 @@
 
 .showcase-badge {
     display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 800;
+    font-family: var(--font-body, sans-serif);
+    font-size: 0.8rem;              /* ~12–13px eyebrow label */
+    font-weight: 600;
     letter-spacing: 0.12em;
     color: #1E6B37;
     margin-bottom: 8px;
+    text-transform: uppercase;
 }
 
 .showcase-title {
@@ -116,6 +118,8 @@
     font-weight: 700;
     color: #122416;
     margin: 0 0 10px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
 }
 
 .showcase-subtitle {
@@ -181,6 +185,8 @@
     padding: 6px 14px;
     border-radius: 30px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    font-variant-numeric: tabular-nums; /* align NPR prices cleanly */
+    font-family: var(--font-body, sans-serif);
 }
 
 .showcase-content {
@@ -191,11 +197,13 @@
 }
 
 .category-tag {
-    font-size: 0.75rem;
-    font-weight: 800;
-    letter-spacing: 0.08em;
+    font-family: var(--font-body, sans-serif);
+    font-size: 0.8rem;             /* ~12–13px eyebrow label */
+    font-weight: 600;
+    letter-spacing: 0.12em;
     color: #1E6B37;
     margin-bottom: 6px;
+    text-transform: uppercase;
 }
 
 .item-title {
@@ -314,10 +322,12 @@
 }
 
 .branch-pill {
-    font-size: 0.72rem;
-    font-weight: 800;
-    letter-spacing: 0.08em;
+    font-family: var(--font-body, sans-serif);
+    font-size: 0.8rem;             /* ~12–13px eyebrow label */
+    font-weight: 600;
+    letter-spacing: 0.12em;
     color: #1E6B37;
+    text-transform: uppercase;
 }
 
 .open-chip {
@@ -336,6 +346,8 @@
     font-weight: 700;
     color: #122416;
     margin: 0 0 18px;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
 }
 
 .location-detail-list {
